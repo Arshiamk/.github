@@ -1,0 +1,71 @@
+name: Bug report
+description: Something behaves differently from what the docs or the code promise
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. The single most useful thing you can give me is a
+        **minimal reproduction** — the smallest input that triggers the problem.
+
+        Security vulnerability? Don't file it here — see the repository's
+        SECURITY.md for private reporting.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What did you observe? Paste exact error output rather than paraphrasing it.
+      placeholder: The evaluator returned `pass` for an empty fixture.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected instead
+      placeholder: An empty fixture should yield `inconclusive` — absence of evidence is not approval.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Ideally a minimal code sample or command sequence.
+      value: |
+        1.
+        2.
+        3.
+      render: markdown
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Release tag, package version, or commit SHA.
+      placeholder: v0.1.0 / commit 1a2b3c4
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, language runtime version, and anything else relevant.
+      placeholder: |
+        OS: Ubuntu 24.04
+        Runtime: Python 3.12.4
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs or output
+      description: This is automatically formatted as code — no backticks needed.
+      render: shell
+    validations:
+      required: false

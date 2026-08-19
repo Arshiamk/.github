@@ -1,0 +1,45 @@
+name: Feature request
+description: Suggest a capability, rule, or improvement
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Lead with the **problem**, not the solution. Knowing what you're actually
+        trying to achieve often surfaces a better answer than the one either of
+        us started with.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: Describe the situation you hit, not the feature you want.
+      placeholder: I need to gate a release on readiness, but the CLI exit codes don't distinguish "not ready" from "tool error", so my pipeline can't tell a real failure from a broken run.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to happen?
+      validations:
+        required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What have you tried or considered?
+      description: Workarounds you're using now, or approaches you rejected and why.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: contributing
+    attributes:
+      label: Would you be willing to implement this?
+      options:
+        - "Yes, I'd like to submit a PR"
+        - "Yes, with some guidance"
+        - "No, just suggesting"
+    validations:
+      required: false
